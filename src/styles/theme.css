@@ -1,0 +1,96 @@
+/* Variables de thème : mode clair par défaut */
+:root {
+  --bg: #fbf5e8;
+  --card: #ffffff;
+  --text: #2b2840;
+  --muted: #6b6880;
+  --border: #e8e4f0;
+
+  --accent: #7c63c9;
+  --accent-hover: #674eb8;
+  --accent-soft: #eae4fa;
+  --accent-soft-text: #4d3899;
+
+  --tint-resources: #dcddf8;
+  --tint-favorites: #fde0e6;
+  --tint-revisions: #cfefe2;
+  --tint-assistant: #f7e6ae;
+
+  --blue-soft: #dbeafe;
+  --blue-text: #1e40af;
+
+  --success: #7ad3b1;
+  --success-soft: #dcfce7;
+  --success-text: #166534;
+
+  --warning: #fbbf24;
+  --warning-soft: #fef3c7;
+  --warning-text: #92400e;
+
+  --danger: #e55353;
+  --danger-soft: #fee2e2;
+  --danger-text: #b91c1c;
+
+  --pink-badge: #eb718d;
+  --pink-soft: #fde0e6;
+  --pink-text: #9d2449;
+
+  --blob-lilac: rgba(203, 195, 240, 0.5);
+  --blob-blue: rgba(186, 220, 245, 0.5);
+  --blob-butter: rgba(247, 230, 174, 0.55);
+
+  --wave-bg: #dfd8f7;
+  --shadow-sm: 0 4px 16px rgba(43, 40, 64, 0.06);
+  --shadow-md: 0 10px 28px rgba(43, 40, 64, 0.09);
+
+  --font-heading: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-body: "Inter", system-ui, -apple-system, sans-serif;
+  --radius-card: 20px;
+  --radius-pill: 999px;
+}
+
+/* Mode sombre activé via data-theme="dark" sur <html> */
+[data-theme="dark"] {
+  --bg: #14121f;
+  --card: #1e1b2e;
+  --text: #f3f0ff;
+  --muted: #a9a4c0;
+  --border: #312c47;
+
+  --accent: #7c63c9;
+  --accent-hover: #8e76d8;
+  --accent-soft: #2e2748;
+  --accent-soft-text: #d6ccff;
+
+  --tint-resources: #272746;
+  --tint-favorites: #3b222e;
+  --tint-revisions: #1d362f;
+  --tint-assistant: #3b3119;
+
+  --blue-soft: #1e2e4a;
+  --blue-text: #93c5fd;
+
+  --success: #45a380;
+  --success-soft: #18362a;
+  --success-text: #86efac;
+
+  --warning: #d99b18;
+  --warning-soft: #3a2f15;
+  --warning-text: #fcd34d;
+
+  --danger: #e55353;
+  --danger-soft: #3f2027;
+  --danger-text: #fca5a5;
+
+  --pink-badge: #d95d7a;
+  --pink-soft: #3e222f;
+  --pink-text: #f9a8d4;
+
+  --blob-lilac: rgba(124, 99, 201, 0.16);
+  --blob-blue: rgba(96, 165, 250, 0.12);
+  --blob-butter: rgba(247, 230, 174, 0.1);
+
+  --wave-bg: #211d34;
+  --shadow-sm: 0 4px 16px rgba(0, 0, 0, 0.28);
+  --shadow-md: 0 10px 28px rgba(0, 0, 0, 0.4);
+}
